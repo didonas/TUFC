@@ -1,4 +1,5 @@
-export const ENOMOTIA_URL = "https://enomotiatech.com";
+export const FC_TECH_URL = "/founding-team";
+export const ENOMOTIA_URL = FC_TECH_URL;
 
 export const ROUTES = {
   HOME: "/",

@@ -35,7 +35,7 @@ export const NEWS_PAGE_DATA = {
     eyebrow: "PRESS & SUPPORTER BRIEFING",
     title: "Official Club Dispatches Without Rumour or Speculation.",
     editorialNote:
-      "Every club dispatch is issued directly after sign-off across Football Operations, Governance, and Matchday Volunteering alongside ENOMOTIA systems alignment.",
+      "Every club dispatch is issued directly after sign-off across Football Operations, Governance, and Matchday Volunteering alongside FC Technologies systems alignment.",
     cadence: "Milestone-verified releases",
     channel: "Press & Supporter Desk • Chennai",
     ctaLabel: "Contact Press Desk",
@@ -113,20 +113,20 @@ export const NEWS_PAGE_DATA = {
       category: "GOVERNANCE",
       readTime: "4 MIN READ",
       desk: "Founding Charter",
-      title: "Founding Charter Rollout Confirms Four Leaders & Three Open Seats.",
+      title: "Seven-Member Founding Board & FC Technologies Alliance Confirmed.",
       excerpt:
-        "United Thamizhagam FC has published its seven-seat founding leadership architecture in the open — naming four confirmed leaders anchored operationally with ENOMOTIA alongside three upcoming seats marked To Be Announced.",
+        "United Thamizhagam FC has finalized all seven seats of its founding leadership board — bringing together Johan Cruyff, Pep Guardiola, club founders, and technical backing from FC Technologies.",
       details:
-        "Rather than delaying club accountability until every role is filled behind closed doors, the founding charter separates immediate operational mandates across Governance and Football Operations while keeping Seats 05 through 07 visibly reserved for Media, Community Volunteering, and Treasury Compliance. ENOMOTIA systems alignment reinforces transparent match telemetry and long-range Project 2047 runway planning from day one. Each remaining seat will publish its full profile and mandate directly on the Founding Team page once confirmed.",
+        "All seven founding seats inside United Thamizhagam FC are active across Governance, Football Operations, Culture & Media, Community Youth, and Treasury Transparency. Anchored with FC Technologies for shared match telemetry and long-range Project 2047 planning, every confirmed leader oversees published club mandates visible on our Founding Team board.",
       highlights: [
-        "04 confirmed seats across Governance & Ops",
-        "03 seats reserved for Media, Community & Finance",
-        "Operational systems backed with ENOMOTIA",
+        "All 7 founding leadership seats confirmed",
+        "Operational systems powered by FC Technologies",
+        "Governance, Sporting, Community & Finance live",
       ],
       image: "/images/hero-crest-reveal.jpg",
       imageAlt: "United Thamizhagam FC official crest displayed over the stadium pitch",
       ctaHref: ROUTES.FOUNDING_TEAM,
-      ctaLabel: "View Founding Seats",
+      ctaLabel: "View Founding Board",
     },
     {
       id: "divup-provisional-spec",

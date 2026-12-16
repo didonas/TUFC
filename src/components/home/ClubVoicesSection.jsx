@@ -2,8 +2,9 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ENOMOTIA_URL } from "@/constants";
+import { FC_TECH_URL } from "@/constants";
 import { CLUB_VOICES } from "@/data/home";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
@@ -69,16 +70,14 @@ export function ClubVoicesSection() {
 
               <p className="mt-6 font-subheading text-sm font-bold text-heading">{current.name}</p>
               <p className="mt-0.5 font-body text-xs font-medium text-text">{current.role}</p>
-              {current.mark.toLowerCase() === "enomotia" ? (
+              {current.mark.toLowerCase() === "fc technologies" ? (
                 <p className="mt-2">
-                  <a
-                    href={ENOMOTIA_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href={FC_TECH_URL}
                     className="rounded-sm font-heading text-2xl font-extrabold lowercase tracking-tight text-primary transition-colors hover:text-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                   >
                     {current.mark}
-                  </a>
+                  </Link>
                 </p>
               ) : (
                 <p className="mt-2 font-heading text-2xl font-extrabold lowercase tracking-tight text-heading">

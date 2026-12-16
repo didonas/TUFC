@@ -3,7 +3,7 @@ export const JOIN_MEMBERSHIP_DATA = {
   eyebrow: "JOIN THE CLUB • PROVISIONAL DRAFT POLICY",
   title: "Four Provisional Tiers. Built for Supporter Governance.",
   subtitle:
-    "Flagged clearly as the club's provisional draft policy — not endorsed or signed off by ENOMOTIA as final. Select a tier to preview rights and register interest; real payment charging remains switched off until club entity and payment gateway onboarding are complete.",
+    "Flagged clearly as the club's provisional draft policy — awaiting final legal entity and FC Technologies platform adoption. Select a tier to preview rights and register interest; real payment charging remains switched off until club entity and payment gateway onboarding are complete.",
   dependencyNotice: {
     label: "DEFERRED PAYMENT DEPENDENCY",
     text: "The club is setting up its registered legal entity, bank account, hosting, and merchant payment gateway directly. No real charges are taken online yet — choosing a tier logs your sign-up intent without a half-built checkout.",
@@ -143,7 +143,7 @@ export const JOIN_MEMBERSHIP_DATA = {
       phase: "Open Preview",
       description:
         "Compare Fan (Free), Super Fan (₹300/yr), Member (₹15,000 × 2/yr), and Super Member (₹50,000/yr) in the provisional rights matrix to see how public polls, secret ballots, and election rules differ.",
-      note: "Provisional draft policy • Terms remain open before ENOMOTIA sign-off.",
+      note: "Provisional draft policy • Terms remain open ahead of FC Technologies systems finalization.",
     },
     {
       number: "02",
@@ -201,7 +201,7 @@ export const JOIN_MEMBERSHIP_DATA = {
       topic: "Zero Pre-Gateway Charging",
       question: "Why is no online payment collected during pre-launch registration?",
       answer:
-        "Real online charging depends on registered legal entity completion, club bank onboarding, and verified merchant payment gateway setup handled directly by the club. Rather than running a half-built checkout, online billing stays off until infrastructure goes live — and remember this tier structure is a provisional draft policy not yet signed off by ENOMOTIA.",
+        "Real online charging depends on registered legal entity completion, club bank onboarding, and verified merchant payment gateway setup handled directly by the club. Rather than running a half-built checkout, online billing stays off until infrastructure goes live — and remember this tier structure is a provisional draft policy pending final adoption alongside FC Technologies.",
     },
   ],
 };

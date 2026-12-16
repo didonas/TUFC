@@ -1,12 +1,12 @@
 "use client";
 
-import { Check, Copy } from "lucide-react";
+import { ArrowRight, Check, Copy } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { FlipText } from "@/components/ui/FlipText";
-import { ENOMOTIA_URL, ROUTES } from "@/constants";
+import { FC_TECH_URL, ROUTES } from "@/constants";
 import styles from "./Footer.module.css";
 
 const FOOTER_NAV_COLUMNS = [
@@ -160,49 +160,60 @@ export function Footer() {
     <footer className={styles.footer}>
       {/* Band 1: Full-Bleed Dark Squad Lineup Banner (Omitted on Legal & Offline Utility Pages) */}
       {showRecruitmentBanner ? (
-        <div className="relative flex min-h-[30svh] w-full flex-none flex-col justify-center overflow-hidden bg-secondary">
+        <div className="relative flex min-h-[28svh] w-full flex-none flex-col justify-center overflow-hidden bg-secondary">
           <Image
             src="/images/footer-lineup-banner.jpg"
             alt=""
             aria-hidden="true"
             fill
             sizes="100vw"
-            className="object-cover object-[50%_38%] opacity-75"
+            className="object-cover object-[50%_38%] opacity-65"
           />
           <div
-            className="pointer-events-none absolute inset-0 bg-linear-to-r from-secondary/92 via-primary/35 to-secondary/92"
+            className="pointer-events-none absolute inset-0 bg-linear-to-r from-secondary/95 via-secondary/55 to-secondary/92"
             aria-hidden="true"
           />
           <div
-            className="pointer-events-none absolute inset-0 bg-linear-to-b from-secondary/60 via-transparent to-primary/35"
+            className="pointer-events-none absolute inset-0 bg-linear-to-b from-secondary/50 via-transparent to-primary/40"
             aria-hidden="true"
           />
 
           <div
-            className={`${styles.container} relative z-10 flex min-h-[220px] items-center py-12 sm:min-h-[250px] sm:py-14`}
+            className={`${styles.container} relative z-10 flex min-h-[220px] items-center py-12 sm:min-h-[248px] sm:py-14`}
           >
-            <div className="grid w-full grid-cols-1 items-center gap-8 md:grid-cols-12">
-              <div className="md:col-span-5 xl:col-span-4">
-                <h2 className="font-heading text-2xl font-bold leading-[1.12] tracking-tight text-on-primary sm:text-3xl lg:text-[2.15rem]">
-                  Step Into the
-                  <br />
-                  United Squad?
+            <div className="flex w-full flex-col justify-between gap-8 md:flex-row md:items-center">
+              <div className="max-w-md space-y-2">
+                <span className="inline-block rounded-[4px] bg-primary px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-on-primary">
+                  தமிழகம் • Chennai Football
+                </span>
+                <h2 className="font-heading text-2xl font-bold leading-[1.12] tracking-tight text-on-primary sm:text-3xl lg:text-[2.2rem]">
+                  Step Into the United Squad?
                 </h2>
-                <Link
-                  href={ROUTES.CONTACT}
-                  className="group mt-6 inline-flex items-center justify-center rounded-full px-6 py-2.5 font-subheading text-[11px] font-bold uppercase tracking-[0.18em] text-on-primary outline-1 -outline-offset-1 outline-accent/70 transition-colors duration-200 hover:bg-primary hover:outline-primary focus-visible:bg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                >
-                  <FlipText text="Connect" accentOnHover={false} />
-                </Link>
+                <p className="font-body text-xs text-accent sm:text-sm">
+                  Open for players, voting members, volunteers &amp; partners.
+                </p>
               </div>
 
-              <div className="md:col-span-5 md:col-start-8 xl:col-span-4 xl:col-start-9">
-                <p className="font-body text-sm font-medium text-accent sm:text-base">
-                  Open for new players, members &amp; partners for
-                </p>
-                <p className="mt-1.5 font-heading text-2xl font-bold leading-tight tracking-tight text-on-primary sm:text-3xl md:text-2xl lg:text-3xl xl:text-[2.15rem]">
+              <div className="flex flex-col items-start gap-4 md:items-end md:text-right">
+                <p className="font-heading text-xl font-bold leading-tight tracking-tight text-on-primary sm:text-2xl lg:text-3xl">
                   DIVUP5 Season 2026
                 </p>
+
+                <div className="flex flex-wrap items-center gap-3">
+                  <Link
+                    href={ROUTES.JOIN}
+                    className="inline-flex items-center gap-2 rounded-full bg-background px-6 py-2.5 font-subheading text-xs font-bold uppercase tracking-[0.14em] text-primary transition-colors hover:bg-section focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-background"
+                  >
+                    <span>Join Club</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    href={ROUTES.CONTACT}
+                    className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 font-subheading text-xs font-bold uppercase tracking-[0.14em] text-on-primary transition-colors hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  >
+                    <FlipText text="Connect" accentOnHover={false} />
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
@@ -328,14 +339,12 @@ export function Footer() {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-[1.3fr_1.2fr_1.05fr_0.7fr] lg:items-center lg:gap-6">
             <p className="font-body text-xs text-text">
               &copy; 2026{" "}
-              <a
-                href={ENOMOTIA_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href={FC_TECH_URL}
                 className={`group inline-flex rounded-sm font-semibold text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.footerLinkUnderline}`}
               >
-                <FlipText text="ENOMOTIA" accentOnHover={false} />
-              </a>{" "}
+                <FlipText text="FC Technologies" accentOnHover={false} />
+              </Link>{" "}
               &mdash; All rights reserved.
             </p>
             {LEGAL_LINKS.map((item, index) => (

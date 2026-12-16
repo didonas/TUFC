@@ -210,7 +210,7 @@ export const FOOTBALL_SPONSORS = {
   eyebrow: "Club Ecosystem & Partners",
   title: "Built Transparently With Our Founding Partner",
   rowOne: [
-    { name: "ENOMOTIA", tag: "Founding Club Partner" },
+    { name: "FC TECHNOLOGIES", tag: "Founding Club Partner" },
     { name: "PROJECT 2047", tag: "Long-Horizon Club Vision" },
     { name: "DIVUP5", tag: "10-Match Progression Ladder" },
   ],
@@ -270,7 +270,7 @@ export const CLUB_VOICES = [
   {
     name: "Dinesh Pandiyan",
     role: "First Team Goalkeeper",
-    mark: "enomotia",
+    mark: "fc technologies",
     image: "/images/voices/cutout-3.png",
     segments: [
       { text: "Clean sheets ", highlight: true },
@@ -303,8 +303,8 @@ export const CLUB_ECOSYSTEM_DATA = {
   crestAlt: "United Thamizhagam FC Official Crest",
   signature: "United Forever",
   partnerNode: {
-    eyebrow: "OFFICIAL PARTNER",
-    name: "ENOMOTIA",
+    eyebrow: "OFFICIAL TECH PARTNER",
+    name: "FC TECHNOLOGIES",
   },
   nilgiriTahr: {
     eyebrow: "01 / THE NILGIRI TAHR",

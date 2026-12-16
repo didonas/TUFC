@@ -138,7 +138,7 @@ export const FAN_OWNED_DATA = {
       "Good intentions alone cannot protect a football club when money or outside pressure arrives. These four institutional safeguards lock supporter control into how United Thamizhagam FC operates.",
     charterNote: {
       label: "ENTITY & CHARTER READINESS",
-      text: "Written to anchor the club's registered legal entity alongside ENOMOTIA-backed operational transparency as club banking and gateway onboarding finalize.",
+      text: "Written to anchor the club's registered legal entity alongside FC Technologies-backed operational transparency as club banking and gateway onboarding finalize.",
     },
     rules: [
       {

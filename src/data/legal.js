@@ -40,7 +40,7 @@ export const COOKIES_PAGE_DATA = {
   lastUpdated: "DECEMBER 2026",
   metadata: {
     code: "UTFC-CK-2026",
-    steward: "United Thamizhagam FC & ENOMOTIA",
+    steward: "United Thamizhagam FC & FC Technologies",
     jurisdiction: "Chennai, Tamil Nadu",
     deskEmail: "hello@unitedfc.club",
   },
@@ -66,7 +66,7 @@ export const COOKIES_PAGE_DATA = {
       tag: "Governance",
       title: "WHO IS RESPONSIBLE",
       paragraphs: [
-        "United Thamizhagam FC (operated operationally alongside ENOMOTIA at Chennai Grassroots Complex, Tamil Nadu 600001) maintains this website strictly as a supporter, competition, and club governance information platform.",
+        "United Thamizhagam FC (operated operationally alongside FC Technologies at Chennai Grassroots Complex, Tamil Nadu 600001) maintains this website strictly as a supporter, competition, and club governance information platform.",
         "Unlike commercial media portals, this domain does not monetize supporter attention through behavioral ad networks or affiliate tracking cookies. Digital stewardship is routed cleanly through functional club desks rather than opaque third-party brokers.",
         "Any question regarding browser storage, local state keys, or consent logging can be directed to hello@unitedfc.club.",
       ],
@@ -126,7 +126,7 @@ export const COOKIES_PAGE_DATA = {
       tag: "External Links",
       title: "EXTERNAL SOCIAL & PARTNER CHANNELS",
       paragraphs: [
-        "Links leading to United Thamizhagam FC social channels including X, LinkedIn, Instagram, and Facebook, as well as the external ENOMOTIA website, navigate directly to independent domains operated by separate organizations.",
+        "Links leading to United Thamizhagam FC social channels including X, LinkedIn, Instagram, and Facebook, as well as FC Technologies partner profiles, navigate directly to dedicated partner pages or separate domains.",
         "United Thamizhagam FC does not embed invisible social-network follow pixels or background retargeting scripts on club pages.",
         "External providers set their own cookies only after you choose to leave the United Thamizhagam FC domain and are governed entirely by their respective privacy and cookie charters.",
       ],
@@ -172,7 +172,7 @@ export const PRIVACY_PAGE_DATA = {
   lastUpdated: "DECEMBER 2026",
   metadata: {
     code: "UTFC-PR-2026",
-    steward: "United Thamizhagam FC & ENOMOTIA",
+    steward: "United Thamizhagam FC & FC Technologies",
     jurisdiction: "Chennai, Tamil Nadu",
     deskEmail: "hello@unitedfc.club",
   },
@@ -198,7 +198,7 @@ export const PRIVACY_PAGE_DATA = {
       tag: "Governance",
       title: "DATA CONTROLLER & ROLE-BASED GOVERNANCE",
       paragraphs: [
-        "United Thamizhagam FC, supported operationally by ENOMOTIA from Chennai Grassroots Complex, Tamil Nadu 600001, acts as steward for personal records submitted through open trial notices, volunteer registrations, membership interest forms, and matchday inquiries.",
+        "United Thamizhagam FC, supported operationally by FC Technologies from Chennai Grassroots Complex, Tamil Nadu 600001, acts as steward for personal records submitted through open trial notices, volunteer registrations, membership interest forms, and matchday inquiries.",
         "Inbound club communications are structured around four transparent role-based desks—Sponsorship (sponsorship@unitedfc.club), Membership (membership@unitedfc.club), Players (players@unitedfc.club), and Volunteers (volunteers@unitedfc.club)—so named officers can transition cleanly without exposing supporter records across unrelated teams.",
         "General data protection queries, access requests, and consent withdrawals are coordinated centrally through hello@unitedfc.club.",
       ],
@@ -314,7 +314,7 @@ export const TERMS_PAGE_DATA = {
   lastUpdated: "DECEMBER 2026",
   metadata: {
     code: "UTFC-TM-2026",
-    steward: "United Thamizhagam FC & ENOMOTIA",
+    steward: "United Thamizhagam FC & FC Technologies",
     jurisdiction: "Chennai, Tamil Nadu",
     deskEmail: "hello@unitedfc.club",
   },
@@ -340,7 +340,7 @@ export const TERMS_PAGE_DATA = {
       tag: "Governance",
       title: "ACCEPTANCE & FAN-OWNED CHARTER",
       paragraphs: [
-        "By accessing the United Thamizhagam FC website, expressing membership interest, casting public polls or member ballots, applying for open trials or volunteer crews, or attending fixtures operated by United Thamizhagam FC (backed operationally with ENOMOTIA), you agree to abide by these Terms of Service.",
+        "By accessing the United Thamizhagam FC website, expressing membership interest, casting public polls or member ballots, applying for open trials or volunteer crews, or attending fixtures operated by United Thamizhagam FC (backed operationally with FC Technologies), you agree to abide by these Terms of Service.",
         "United Thamizhagam FC is structured around a 100% fan-owned grassroots constitution: no private shareholder may sell, relocate, or extract commercial dividends from the club, and club resources remain dedicated to Chennai football operations.",
         "If you do not accept any provision of these terms, please refrain from submitting operational registrations, attending club trial grounds, or reproducing club intellectual property.",
       ],
@@ -350,7 +350,7 @@ export const TERMS_PAGE_DATA = {
       tag: "Membership",
       title: "PROVISIONAL TIERS & DEFERRED CHECKOUT",
       paragraphs: [
-        "The four membership tiers displayed across this platform—Fan (Free), Super Fan (₹300/year), Member (₹15,000 × 2/year), and Super Member (₹50,000/year)—represent the club's provisional draft governance policy and are explicitly flagged as awaiting final legal-entity adoption rather than final endorsement by ENOMOTIA.",
+        "The four membership tiers displayed across this platform—Fan (Free), Super Fan (₹300/year), Member (₹15,000 × 2/year), and Super Member (₹50,000/year)—represent the club's provisional draft governance policy and are explicitly flagged as awaiting final legal-entity adoption rather than final commercial endorsement by FC Technologies.",
         "No live online payments, dues, or recurring charges are processed until the club completes legal entity incorporation, dedicated club banking, and verified merchant payment gateway onboarding.",
         "Submitting a tier selection through the Join or Contact desks records non-binding expression of interest only; paid membership benefits, ballot access, and election standing activate strictly upon future verified enrollment.",
       ],
@@ -420,7 +420,7 @@ export const TERMS_PAGE_DATA = {
       tag: "Intellectual Property",
       title: "CREST, BRAND & INTELLECTUAL PROPERTY",
       paragraphs: [
-        "All United Thamizhagam FC trademarks, crest artwork (including the Nilgiri Tahr and Sikku Kolam visual identity), Project 2047 heritage materials, DIVUP documentation, matchday photography, reels, and editorial copy—alongside the ENOMOTIA wordmark and brand assets—remain the exclusive intellectual property of their respective owners.",
+        "All United Thamizhagam FC trademarks, crest artwork (including the Nilgiri Tahr and Sikku Kolam visual identity), Project 2047 heritage materials, DIVUP documentation, matchday photography, reels, and editorial copy—alongside the FC Technologies wordmark and brand assets—remain the exclusive intellectual property of their respective owners.",
         "Supporters and community journalists are warmly welcome to share unedited match logs, news links, and club photography for non-commercial commentary with clear United Thamizhagam FC attribution.",
         "Printing unauthorized merchandise, selling counterfeit match passes, scraping squad data for commercial betting feeds, training third-party commercial AI models on club media without license, or misrepresenting commercial sponsorship or endorsement is strictly prohibited.",
       ],
@@ -431,7 +431,7 @@ export const TERMS_PAGE_DATA = {
       title: "RECORD ACCURACY & LIABILITY BOUNDARIES",
       paragraphs: [
         "United Thamizhagam FC publishes squad appearances, goalscorers, yellow/red card logs, and DIVUP points totals in good faith following post-match verification, without warranty against temporary clerical updates or network outages.",
-        "To the fullest extent permitted by applicable law, neither United Thamizhagam FC nor ENOMOTIA shall be liable for indirect or incidental damages arising from temporary website downtime, external social-platform interruptions, or weather-driven fixture postponements.",
+        "To the fullest extent permitted by applicable law, neither United Thamizhagam FC nor FC Technologies shall be liable for indirect or incidental damages arising from temporary website downtime, external social-platform interruptions, or weather-driven fixture postponements.",
         "Nothing in these terms limits statutory personal rights or non-waivable obligations under Indian law.",
       ],
     },

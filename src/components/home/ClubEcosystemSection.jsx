@@ -3,30 +3,36 @@
 import { ChevronDown } from "lucide-react";
 import { motion, useTransform } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ENOMOTIA_URL } from "@/constants";
+import { FC_TECH_URL } from "@/constants";
 import { CLUB_ECOSYSTEM_DATA } from "@/data/home";
 
-function EnomotiaPartnerMark() {
+function FcTechnologiesMark() {
   return (
     <svg
       role="img"
       aria-hidden="true"
-      viewBox="56 96 368 272"
-      className="h-9 w-12 shrink-0 xl:h-11 xl:w-14 2xl:h-13 2xl:w-16"
+      viewBox="0 0 64 64"
+      className="h-9 w-9 shrink-0 xl:h-11 xl:w-11 2xl:h-12 2xl:w-12"
       fill="none"
     >
       <path
-        d="M151 208H181V134H334L364 104H178.947C171.488 103.888 164.303 106.807 159.035 112.09C153.767 117.372 150.868 124.565 151 132.024V208Z"
-        className="fill-heading"
+        d="M14 10h36l6 10v24l-24 12L8 44V20l6-10z"
+        className="stroke-heading"
+        strokeWidth="4"
+        strokeLinejoin="round"
       />
       <path
-        d="M151 256H181V330H334L364 360H178.947C171.488 360.112 164.303 357.193 159.035 351.91C153.767 346.628 150.868 339.435 151 331.976V256Z"
-        className="fill-heading"
+        d="M20 22h14v5H25v4h7v5h-7v8h-5V22z"
+        className="fill-primary"
       />
-      <circle cx="87" cy="231.8" r="24.5" className="fill-heading" />
-      <circle cx="392.1" cy="231.8" r="24.5" className="fill-primary" />
-      <path d="M129 231.8H351" className="stroke-primary" strokeWidth="12" strokeLinecap="round" />
+      <path
+        d="M44 27a6.5 6.5 0 0 0-5.5 6.5A6.5 6.5 0 0 0 44 40"
+        className="stroke-heading"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
@@ -37,18 +43,16 @@ function PartnerCenterNode({ data }) {
       <p className="font-body text-[11px] font-bold uppercase tracking-[0.22em] text-primary">
         {data.eyebrow}
       </p>
-      <a
-        href={ENOMOTIA_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Visit ENOMOTIA website (opens in a new tab)"
+      <Link
+        href={FC_TECH_URL}
+        aria-label="Explore FC Technologies founding partnership"
         className="group mt-1 inline-flex items-center gap-3 rounded-sm transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
       >
-        <EnomotiaPartnerMark />
+        <FcTechnologiesMark />
         <span className="font-heading text-2xl font-extrabold tracking-tight text-heading transition-colors group-hover:text-primary xl:text-3xl 2xl:text-4xl">
           {data.name}
         </span>
-      </a>
+      </Link>
     </div>
   );
 }
