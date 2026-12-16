@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #66142a;
+  --secondary: #221e1e;
+  --accent: #ccae9b;
+  --background: #fbf7f6;
+
+  --color-background: var(--background);
+  --color-navbar: var(--background);
+  --color-section: #f3ebe7;
+  --color-surface: #e8dad2;
+  --color-primary: var(--primary);
+  --color-primary-hover: #4b0d1e;
+  --color-on-primary: var(--background);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-heading: var(--secondary);
+  --color-text: rgba(34, 30, 30, 0.82);
+  --color-divider: #e4d5cd;
+
+  --app-font-heading: var(--font-gf-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --app-font-subheading: var(--font-gf-manrope), ui-sans-serif, system-ui, sans-serif;
+  --app-font-body: var(--font-gf-inter), ui-sans-serif, system-ui, sans-serif;
+  --app-font-sports: var(--font-gf-bebas-neue), ui-sans-serif, system-ui, sans-serif;
+  --app-font-accent: var(--font-gf-parisienne), cursive;
+  --font-heading: var(--app-font-heading);
+  --font-subheading: var(--app-font-subheading);
+  --font-body: var(--app-font-body);
+  --font-sports: var(--app-font-sports);
+  --font-accent: var(--app-font-accent);
+  --font-sans: var(--app-font-body);
+
+  --container-max: 1440px;
+  --section-padding-x: clamp(1.25rem, 3vw, 2.5rem);
+  --editorial-container-max: 1440px;
+  --editorial-padding-x: clamp(1.25rem, 4vw, 3.5rem);
+  --section-padding-y: 3rem;
+  --navbar-height: 64px;
+  --hero-title-size: 3.5rem;
+  --section-title-size: 2.25rem;
+  --stat-value-size: 3.75rem;
+  --body-size: 1rem;
+}
+
+@import "../styles/responsive/mobile.css";
+@import "../styles/responsive/hd-720.css";
+@import "../styles/responsive/fhd-1080.css";
+@import "../styles/responsive/qhd-2k.css";
+@import "../styles/responsive/uhd-4k.css";
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-navbar: var(--color-navbar);
+  --color-section: var(--color-section);
+  --color-surface: var(--color-surface);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-on-primary: var(--color-on-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-heading: var(--color-heading);
+  --color-text: var(--color-text);
+  --color-divider: var(--color-divider);
+
+  --font-sans: var(--app-font-body);
+  --font-heading: var(--app-font-heading);
+  --font-subheading: var(--app-font-subheading);
+  --font-body: var(--app-font-body);
+  --font-sports: var(--app-font-sports);
+  --font-accent: var(--app-font-accent);
+}
+
+.hero-original-typography {
+  --app-font-heading: var(--font-gf-league-spartan), ui-sans-serif, system-ui, sans-serif;
+  --app-font-subheading: var(--font-gf-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --app-font-body: var(--font-gf-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --app-font-sports: var(--font-gf-bebas-neue), ui-sans-serif, system-ui, sans-serif;
+  --app-font-accent: var(--font-gf-parisienne), cursive;
+  --font-heading: var(--app-font-heading);
+  --font-subheading: var(--app-font-subheading);
+  --font-body: var(--app-font-body);
+  --font-sports: var(--app-font-sports);
+  --font-accent: var(--app-font-accent);
+  --font-sans: var(--app-font-body);
+  font-family: var(--app-font-body);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--app-font-body);
+    font-size: 16px;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--app-font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--app-font-heading);
+    color: var(--color-heading);
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--app-font-subheading);
+    color: var(--color-heading);
+  }
+}
+
+/* Lifeline — intro animation plumbing */
+@keyframes lifeline-rail-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes lifeline-marker-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes lifeline-labels-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.lifeline-rail-intro {
+  transform: scaleX(var(--lifeline-intro-progress, 0));
+  transform-origin: left center;
+}
+
+.lifeline-rail-intro-vertical {
+  transform: scaleY(var(--lifeline-intro-progress, 0));
+  transform-origin: top center;
+}
+
+.lifeline-marker-intro {
+  opacity: 0;
+  animation: lifeline-marker-in var(--lifeline-marker-fade-ms, 420ms) cubic-bezier(0.22, 1, 0.36, 1)
+    forwards;
+}
+
+.lifeline-labels-intro {
+  opacity: 0;
+  animation: lifeline-labels-in var(--lifeline-labels-ms, 600ms) cubic-bezier(0.22, 1, 0.36, 1)
+    forwards;
+}
+
+.lifeline-labels.is-pinned {
+  z-index: 20;
+}
+
+.lifeline-typeset {
+  --lifeline-font: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--lifeline-font);
+}

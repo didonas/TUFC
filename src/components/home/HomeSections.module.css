@@ -1,0 +1,131 @@
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--section-padding-x);
+}
+
+.sectionSpace {
+  padding-block: var(--section-padding-y);
+}
+
+.heroSection {
+  position: relative;
+  height: 100svh;
+  padding-top: var(--navbar-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--color-background);
+}
+
+.heroTitle {
+  font-size: var(--hero-title-size);
+  line-height: 0.94;
+}
+
+.secondSectionGraphite {
+  display: flex;
+  align-items: center;
+  min-height: 100svh;
+  padding-top: clamp(7rem, 14vh, 11rem);
+  padding-bottom: var(--section-padding-y);
+  background: linear-gradient(
+    180deg,
+    rgba(243, 235, 231, 0) 0%,
+    rgba(243, 235, 231, 0.28) 70px,
+    rgba(243, 235, 231, 0.68) 145px,
+    rgba(243, 235, 231, 0.94) 215px,
+    #f3ebe7 270px,
+    #f3ebe7 100%
+  );
+}
+
+.sectionTitle {
+  font-size: var(--section-title-size);
+  line-height: 1.1;
+}
+
+.statValue {
+  font-size: var(--stat-value-size);
+  line-height: 1;
+}
+
+.bodyText {
+  font-size: var(--body-size);
+  line-height: 1.65;
+}
+
+.angledFrame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.angledFrame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(34, 30, 30, 0.06) 0%, rgba(34, 30, 30, 0.28) 100%);
+  pointer-events: none;
+}
+
+.editorialMedia {
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marqueeTrackWrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.marqueeTrack,
+.marqueeTrackReverse {
+  display: flex;
+  width: max-content;
+  gap: 4.5rem;
+  padding-right: 4.5rem;
+  animation: marqueeScroll 46s linear infinite;
+  will-change: transform;
+}
+
+.marqueeTrackReverse {
+  animation-direction: reverse;
+  animation-duration: 32s;
+}
+
+.marqueeTrackWrap:hover .marqueeTrack,
+.marqueeTrackWrap:hover .marqueeTrackReverse {
+  animation-play-state: paused;
+}
+
+.sponsorItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  opacity: 0.88;
+  transition: opacity 200ms ease;
+}
+
+.sponsorItem:hover {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack,
+  .marqueeTrackReverse {
+    animation: none;
+  }
+}

@@ -1,0 +1,15 @@
+/* 720p HD View (768px to 1599.98px, centered around 1280x720) */
+@media screen and (min-width: 768px) and (max-width: 1599.98px) {
+  :root {
+    --container-max: 1440px;
+    --section-padding-x: clamp(1.25rem, 2.5vw, 2.5rem);
+    --editorial-container-max: 1440px;
+    --editorial-padding-x: clamp(1.5rem, 4.5vw, 3.5rem);
+    --section-padding-y: 3.5rem;
+    --navbar-height: 64px;
+    --hero-title-size: 3.75rem;
+    --section-title-size: 2.25rem;
+    --stat-value-size: 3.75rem;
+    --body-size: 1rem;
+  }
+}

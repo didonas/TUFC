@@ -1,0 +1,15 @@
+/* 8K UHD View (7400px to 13999.98px, centered around 7680x4320) */
+@media screen and (min-width: 7400px) and (max-width: 13999.98px) {
+  :root {
+    --container-max: 6200px;
+    --section-padding-x: 6rem;
+    --editorial-container-max: calc(var(--container-max) * 0.75 + var(--section-padding-x) * 2);
+    --editorial-padding-x: var(--section-padding-x);
+    --section-padding-y: 9rem;
+    --navbar-height: 140px;
+    --hero-title-size: 13.5rem;
+    --section-title-size: 7.5rem;
+    --stat-value-size: 11rem;
+    --body-size: 2.5rem;
+  }
+}

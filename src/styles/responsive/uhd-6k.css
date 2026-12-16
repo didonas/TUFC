@@ -1,0 +1,15 @@
+/* 6K Display View (5600px to 7399.98px, centered around 6016x3384) */
+@media screen and (min-width: 5600px) and (max-width: 7399.98px) {
+  :root {
+    --container-max: 4800px;
+    --section-padding-x: 4.5rem;
+    --editorial-container-max: calc(var(--container-max) * 0.75 + var(--section-padding-x) * 2);
+    --editorial-padding-x: var(--section-padding-x);
+    --section-padding-y: 7rem;
+    --navbar-height: 116px;
+    --hero-title-size: 10.5rem;
+    --section-title-size: 5.75rem;
+    --stat-value-size: 8.75rem;
+    --body-size: 2rem;
+  }
+}

@@ -1,0 +1,208 @@
+.navbarWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: var(--navbar-height);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 300;
+  /* Warm ivory (#FBF7F6) gradient fading smoothly to transparent at bottom */
+  background: linear-gradient(
+    180deg,
+    rgba(251, 247, 246, 0.96) 0%,
+    rgba(251, 247, 246, 0.88) 52%,
+    rgba(251, 247, 246, 0.62) 78%,
+    rgba(251, 247, 246, 0.18) 92%,
+    transparent 100%
+  );
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: none;
+  outline: none;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.navbarWrapper::after {
+  display: none;
+}
+
+.island {
+  width: 100%;
+  max-width: var(--container-max);
+  height: 100%;
+  padding: 0 var(--section-padding-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  position: relative;
+}
+
+.brandLogo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(0.95rem, 1.3vw, 1.3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-heading);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.brandLogo:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.brandName {
+  display: inline-flex;
+  white-space: nowrap;
+}
+
+.rightGroup {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 2.2vw, 2.5rem);
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.65rem, 1.25vw, 1.65rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+}
+
+.navLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 0;
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(34, 30, 30, 0.84);
+  text-decoration: none;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navLink:focus-visible {
+  color: var(--color-primary);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.navLinkActive {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.mobileMenuButton {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: transparent;
+  color: var(--color-heading);
+  cursor: pointer;
+  transition: opacity 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobileMenuButton:hover,
+.mobileMenuButton:focus-visible {
+  opacity: 0.8;
+  color: var(--color-primary);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.mobileDropdown {
+  display: none;
+  position: fixed;
+  top: var(--navbar-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  min-height: calc(100svh - var(--navbar-height));
+  overflow-y: auto;
+  background-color: var(--color-background);
+  z-index: 290;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  padding: 1.25rem var(--section-padding-x) 2.5rem;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobileNavLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 0;
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(34, 30, 30, 0.84);
+  text-decoration: none;
+  outline: none;
+  perspective: 400px;
+  transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobileNavLink:hover,
+.mobileNavLink:focus-visible {
+  color: var(--color-primary);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.mobileNavLinkActive {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+@media screen and (max-width: 1179.98px) {
+  .desktopNav {
+    display: none;
+  }
+
+  .mobileMenuButton {
+    display: flex;
+  }
+
+  .mobileDropdownOpen {
+    display: flex;
+  }
+}
