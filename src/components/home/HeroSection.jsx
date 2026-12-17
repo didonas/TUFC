@@ -47,6 +47,7 @@ export function HeroSection() {
         prefersReducedMotion ? "min-h-[100svh]" : "lg:h-[220svh]"
       }`}
     >
+      <h1 className="sr-only">United Thamizhagam FC — 100% Fan-Owned Football Club</h1>
       {/* Desktop Sticky Scroll Choreography: UNITED / THAMIZHAGAM -> Old Emblem Constellation -> Collapse */}
       <div
         className={`hidden w-full items-center justify-center overflow-hidden bg-background pt-[var(--navbar-height)] lg:flex ${
@@ -99,7 +100,7 @@ export function HeroSection() {
                     text="THAMIZHAGAM"
                     trigger="auto"
                     textClassName="text-primary"
-                    className="-mt-[0.3em] uppercase text-[clamp(2.4rem,10.8vw,13rem)]"
+                    className="-mt-[0.3em] uppercase text-[clamp(2.4rem,10.2vw,12.5rem)]"
                   />
                 </div>
               </div>
@@ -160,7 +161,7 @@ export function HeroSection() {
                 text="THAMIZHAGAM"
                 trigger="auto"
                 textClassName="text-primary"
-                className="-mt-[0.28em] uppercase text-[clamp(1.9rem,10.6vw,4.4rem)]"
+                className="-mt-[0.28em] uppercase text-[clamp(1.75rem,9.6vw,4.4rem)]"
               />
             </div>
           </div>

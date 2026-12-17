@@ -96,8 +96,8 @@ export function SponsorMarqueeSection({ className = "" }) {
         </p>
       </div>
 
-      <div className="mx-auto mt-6 w-[92%] md:w-[76%]">
-        <div className="overflow-hidden py-2 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+      <div className="mx-auto mt-6 w-full max-w-[var(--container-max)] px-[var(--section-padding-x)]">
+        <div className="overflow-hidden py-2 [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
           <SponsorTrack items={allSponsors} />
         </div>
       </div>

@@ -13,9 +13,6 @@ export const ROUTES = {
   COMMUNITY: "/community",
   NEWS: "/news",
   CONTACT: "/contact",
-  COOKIES: "/cookies",
-  PRIVACY: "/privacy",
-  TERMS: "/terms",
 };
 
 export const BRAND_COLORS = {

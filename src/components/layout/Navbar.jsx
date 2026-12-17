@@ -92,9 +92,9 @@ export function Navbar({ items = mainNavigation }) {
   const navAnimation = prefersReducedMotion
     ? { initial: false, animate: { opacity: 1, y: 0 } }
     : {
-        initial: { opacity: 0, y: -16 },
+        initial: false,
         animate: { opacity: 1, y: 0 },
-        transition: { duration: 0.45, ease: [0.4, 0, 0.2, 1] },
+        transition: { duration: 0.3, ease: [0.4, 0, 0.2, 1] },
       };
 
   return (

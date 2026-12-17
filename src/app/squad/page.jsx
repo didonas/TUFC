@@ -18,7 +18,7 @@ export default function SquadPage() {
   const { system, roster, trialsBanner } = SQUAD_DATA;
 
   return (
-    <main className="bg-background">
+    <main className="overflow-x-clip bg-background">
       <SectionTransitionPair
         firstSection={
           <EditorialPageHero

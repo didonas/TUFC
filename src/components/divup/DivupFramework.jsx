@@ -271,7 +271,75 @@ function PointsThresholdsTableSection() {
               </span>
             </div>
 
-            <div className="overflow-x-auto rounded-[6px] bg-background p-4 sm:p-5">
+            {/* Mobile Stacked Cards (zero horizontal overflow) */}
+            <div className="space-y-2.5 sm:hidden">
+              {DIVUP_POINTS.rows.map((row) => {
+                const isCurrent = row.division === "DIVUP5";
+                const isNoDrop = row.relegation === "Not applicable";
+
+                return (
+                  <div
+                    key={row.division}
+                    className={`rounded-[6px] p-4 ${isCurrent ? "bg-surface/90" : "bg-background"}`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`font-subheading text-base font-extrabold ${
+                          isCurrent ? "text-primary" : "text-heading"
+                        }`}
+                      >
+                        {row.division}
+                      </span>
+                      {isCurrent ? (
+                        <span className="rounded-[6px] bg-primary px-2 py-0.5 font-subheading text-[9px] font-bold uppercase tracking-[0.14em] text-on-primary">
+                          Active
+                        </span>
+                      ) : null}
+                    </div>
+                    <div className="mt-3 grid grid-cols-3 gap-2">
+                      <div className="rounded-[6px] bg-[#EBF7F0] p-2">
+                        <span className="block font-subheading text-[9px] font-bold uppercase tracking-[0.1em] text-[#166534]">
+                          Promote
+                        </span>
+                        <span className="mt-0.5 block font-body text-xs font-bold tabular-nums text-[#166534]">
+                          {row.promotion}
+                        </span>
+                      </div>
+                      <div className="rounded-[6px] bg-[#FEF5E7] p-2">
+                        <span className="block font-subheading text-[9px] font-bold uppercase tracking-[0.1em] text-[#9A5B13]">
+                          Stay
+                        </span>
+                        <span className="mt-0.5 block font-body text-xs font-semibold tabular-nums text-[#9A5B13]">
+                          {row.retention}
+                        </span>
+                      </div>
+                      <div
+                        className={`rounded-[6px] p-2 ${
+                          isNoDrop ? "bg-section" : "bg-[#FDECEC]"
+                        }`}
+                      >
+                        <span
+                          className={`block font-subheading text-[9px] font-bold uppercase tracking-[0.1em] ${
+                            isNoDrop ? "text-text" : "text-[#991B1B]"
+                          }`}
+                        >
+                          Drop
+                        </span>
+                        <span
+                          className={`mt-0.5 block font-body text-xs font-semibold tabular-nums ${
+                            isNoDrop ? "text-text" : "text-[#991B1B]"
+                          }`}
+                        >
+                          {isNoDrop ? "Floor" : row.relegation}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="hidden overflow-x-auto rounded-[6px] bg-background p-4 sm:block sm:p-5">
               <table className="w-full min-w-[500px] text-left" aria-label={DIVUP_POINTS.title}>
                 <thead>
                   <tr>
@@ -442,7 +510,55 @@ function SeasonRecordsSection() {
           </div>
 
           <div className="lg:col-span-7">
-            <div className="rounded-[6px] bg-background p-5 text-heading sm:p-7">
+            {/* Mobile Compact Match Tracker Cards */}
+            <div className="space-y-2.5 sm:hidden">
+              {DIVUP_SEASON_RECORDS.fixtures.map((fixture) => {
+                const isWin = fixture.points === "3";
+                const isScheduled = fixture.result === "Scheduled";
+
+                return (
+                  <div
+                    key={fixture.md}
+                    className="flex items-center justify-between gap-3 rounded-[6px] bg-background p-4 text-heading"
+                  >
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <span className="font-sports text-lg tracking-wider text-primary">
+                          {fixture.md}
+                        </span>
+                        <span className="truncate font-body text-sm font-semibold text-heading">
+                          {fixture.opponent}
+                        </span>
+                      </div>
+                      <div className="mt-1.5">
+                        {isWin ? (
+                          <span className="inline-flex rounded-[6px] bg-[#EBF7F0] px-2.5 py-0.5 font-subheading text-[11px] font-bold tabular-nums text-[#166534]">
+                            WIN {fixture.result}
+                          </span>
+                        ) : fixture.isNext ? (
+                          <span className="inline-flex rounded-[6px] bg-[#FDF6E3] px-2.5 py-0.5 font-subheading text-[10px] font-bold uppercase tracking-[0.12em] text-[#8C6212]">
+                            Next &bull; {fixture.date}
+                          </span>
+                        ) : isScheduled ? (
+                          <span className="inline-flex rounded-[6px] bg-section px-2.5 py-0.5 font-subheading text-[10px] font-semibold uppercase tracking-[0.1em] text-heading">
+                            {fixture.date}
+                          </span>
+                        ) : (
+                          <span className="font-body text-xs tabular-nums text-text">
+                            {fixture.result}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                    <span className="shrink-0 font-sports text-xl tracking-wide tabular-nums text-heading">
+                      {fixture.points === "—" ? "—" : `+${fixture.points}`}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="hidden rounded-[6px] bg-background p-5 text-heading sm:block sm:p-7">
               <div className="overflow-x-auto">
                 <table
                   className="w-full min-w-[420px] text-left"

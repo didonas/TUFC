@@ -87,9 +87,13 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${spaceGrotesk.variable} ${manrope.variable} ${inter.variable} ${leagueSpartan.variable} ${dmSans.variable} ${bebasNeue.variable} ${parisienne.variable}`}
     >
-      <body className="flex min-h-screen flex-col bg-background font-body text-text antialiased">
+      <body
+        suppressHydrationWarning
+        className="flex min-h-screen flex-col bg-background font-body text-text antialiased"
+      >
         <Navbar />
         <div className="flex-1 pt-[var(--navbar-height)]">{children}</div>
         <Footer />

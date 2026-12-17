@@ -1,9 +1,7 @@
 "use client";
 
 import { ChevronDown, ChevronUp, Cookie, X } from "lucide-react";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ROUTES } from "@/constants";
 import { COOKIE_BANNER_DATA, COOKIE_CONSENT_EVENT, COOKIE_CONSENT_STORAGE_KEY } from "@/data/legal";
 
 const DEFAULT_PREFERENCES = {
@@ -89,7 +87,7 @@ export function CookieConsent() {
   return (
     <aside
       aria-label="Cookie preferences notice"
-      className="fixed bottom-4 right-4 z-[260] w-[calc(100vw-2rem)] max-w-[400px] rounded-[6px] bg-section p-5 shadow-[0_24px_60px_rgba(34,30,30,0.18)] sm:bottom-6 sm:right-6 sm:p-6"
+      className="fixed bottom-4 left-4 right-4 z-40 rounded-[6px] bg-section p-4 shadow-[0_24px_60px_rgba(34,30,30,0.18)] sm:bottom-6 sm:left-auto sm:right-6 sm:w-full sm:max-w-[360px] sm:p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2">
@@ -162,16 +160,6 @@ export function CookieConsent() {
               </div>
             );
           })}
-
-          <div className="pt-3">
-            <Link
-              href={ROUTES.COOKIES}
-              onClick={() => setVisible(false)}
-              className="font-subheading text-[11px] font-semibold text-primary transition-opacity hover:opacity-80"
-            >
-              {COOKIE_BANNER_DATA.policyLabel} &rarr;
-            </Link>
-          </div>
         </div>
       ) : null}
 

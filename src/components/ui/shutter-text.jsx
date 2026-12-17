@@ -71,9 +71,9 @@ export default function ShutterText({
               <span key={i} className="relative inline-block overflow-hidden px-[0.1vw]">
                 {/* Main Character */}
                 <motion.span
-                  initial={{ opacity: 0, filter: "blur(10px)" }}
-                  animate={{ opacity: 1, filter: "blur(0px)" }}
-                  transition={{ delay: i * 0.04 + 0.3, duration: 0.8 }}
+                  initial={false}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: i * 0.02, duration: 0.3 }}
                   className={`inline-block font-heading font-extrabold leading-none tracking-tight ${textClassName}`}
                 >
                   {char === " " ? "\u00A0" : char}

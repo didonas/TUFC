@@ -398,7 +398,7 @@ export function TacticalPlaybookSection() {
               <div
                 role="tablist"
                 aria-label="Select tactical phase"
-                className="grid grid-cols-3 gap-2 rounded-[6px] bg-background p-1.5"
+                className="grid grid-cols-3 gap-1.5 rounded-[6px] bg-background p-1.5 sm:gap-2"
               >
                 {PHASES.map((phase) => {
                   const active = activePhaseId === phase.id;
@@ -410,16 +410,16 @@ export function TacticalPlaybookSection() {
                       aria-selected={active}
                       onClick={() => setActivePhaseId(phase.id)}
                       className={cn(
-                        "cursor-pointer rounded-[4px] px-2 py-2.5 text-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary",
+                        "cursor-pointer rounded-[4px] px-1.5 py-2 text-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:px-2 sm:py-2.5",
                         active
                           ? "bg-primary text-on-primary"
                           : "text-heading/75 hover:bg-section hover:text-heading",
                       )}
                     >
-                      <span className="block text-[9px] font-bold uppercase tracking-[0.14em] opacity-80">
+                      <span className="block text-[8px] font-bold uppercase tracking-[0.12em] opacity-80 sm:text-[9px] sm:tracking-[0.14em]">
                         {phase.shape}
                       </span>
-                      <span className="mt-0.5 block text-xs font-extrabold">
+                      <span className="mt-0.5 block text-[11px] font-extrabold leading-tight sm:text-xs">
                         {phase.name}
                       </span>
                     </button>

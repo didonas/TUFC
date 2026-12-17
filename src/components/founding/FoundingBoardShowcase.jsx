@@ -22,15 +22,11 @@ export function FoundingBoardShowcase() {
   const {
     snapshotMetrics,
     leaders,
-    pillars,
-    principles,
-    milestones,
     closing,
   } = FOUNDING_TEAM_DATA;
 
   const [activeCategory, setActiveCategory] = useState("ALL");
   const [activeIndex, setActiveIndex] = useState(leaders.members[0].index);
-  const [charterTab, setCharterTab] = useState("wings");
   const tabRefs = useRef([]);
 
   const visibleMembers =
@@ -371,202 +367,58 @@ export function FoundingBoardShowcase() {
         </div>
       </section>
 
-      {/* SECTION 02: TAMIL HOME CLUB IDENTITY, VOWS & ROADMAP */}
+      {/* SECTION 02: CLUB MANIFESTO FILM + CREST & MOTTO */}
       <section
-        className="py-8 sm:py-12"
-        aria-label="Tamil Home Club Identity and Vows"
+        className="py-10 sm:py-16"
+        aria-label="Club Film: Believe, Belong, Conquer"
       >
         <div className="mx-auto w-full max-w-[var(--container-max)] space-y-6 px-[var(--section-padding-x)]">
-          <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
             <div>
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                02 / தமிழ் அடையாளம் • Home Club Spirit
+              <span className="font-subheading text-xs font-bold uppercase tracking-[0.22em] text-primary">
+                02 / Club Film
               </span>
-              <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-heading md:text-3xl">
-                Our Tamil Roots &amp; Vows
+              <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-heading sm:text-4xl">
+                How We Started. Why We Play Together.
               </h2>
             </div>
 
-            <div
-              role="tablist"
-              aria-label="Tamil home club details"
-              className="grid w-full grid-cols-3 gap-1.5 rounded-[6px] bg-section p-1 md:w-auto md:min-w-[420px]"
-            >
-              {[
-                { id: "wings", label: "Home Spirit" },
-                { id: "standards", label: "Club Vows" },
-                { id: "phases", label: "To 2047" },
-              ].map((tab) => {
-                const selected = charterTab === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={selected}
-                    onClick={() => setCharterTab(tab.id)}
-                    className={cn(
-                      "cursor-pointer rounded-[4px] px-3 py-2 text-center text-[11px] font-bold uppercase tracking-[0.12em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:text-xs",
-                      selected
-                        ? "bg-primary text-on-primary"
-                        : "text-heading/70 hover:bg-surface hover:text-heading",
-                    )}
-                  >
-                    {tab.label}
-                  </button>
-                );
-              })}
-            </div>
+            <p className="font-body text-xs font-medium text-heading/70 sm:text-sm">
+              Hard work &bull; Seven Founders &bull; Tamil Football Culture
+            </p>
           </div>
 
-          {charterTab === "wings" && (
-            <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-              {pillars.items.map((pillar) => (
-                <article
-                  key={pillar.code}
-                  className="relative flex h-full flex-col justify-between gap-4 overflow-hidden rounded-[6px] bg-section p-5 sm:p-6"
-                >
-                  {/* Subtle Sikku Kolam Heritage Corner Accent */}
-                  <svg
-                    viewBox="0 0 64 64"
-                    className="pointer-events-none absolute -right-2 -top-2 h-20 w-20 opacity-30"
-                    aria-hidden="true"
-                  >
-                    <circle cx="32" cy="18" r="2.2" fill="#66142A" />
-                    <circle cx="18" cy="32" r="2.2" fill="#66142A" />
-                    <circle cx="46" cy="32" r="2.2" fill="#66142A" />
-                    <circle cx="32" cy="46" r="2.2" fill="#66142A" />
-                    <path
-                      d="M32 10c10 0 14 10 14 22s-4 22-14 22-14-10-14-22 4-22 14-22zm-22 22c0-10 10-14 22-14s22 4 22 14-10 14-22 14-22-4-22-14z"
-                      fill="none"
-                      stroke="#CCAE9B"
-                      strokeWidth="1.6"
-                    />
-                  </svg>
-
-                  <div className="relative z-10 space-y-3">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="rounded-[4px] bg-primary px-2.5 py-1 text-[11px] font-bold text-on-primary">
-                        {pillar.tamilLabel}
-                      </span>
-                      <span className="rounded-[4px] bg-background px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-primary">
-                        {pillar.tag}
-                      </span>
-                    </div>
-                    <h3 className="font-heading text-lg font-bold text-heading sm:text-xl">
-                      {pillar.title}
-                    </h3>
-                    <p className="text-xs font-semibold text-primary">
-                      {pillar.leads}
-                    </p>
-                    <p className="text-xs leading-relaxed text-heading/80 sm:text-sm">
-                      <EnomotiaText text={pillar.summary} />
-                    </p>
-                  </div>
-
-                  <ul className="relative z-10 space-y-1.5 rounded-[4px] bg-background p-3.5 text-xs text-heading/85">
-                    {pillar.highlights.map((item) => (
-                      <li key={item} className="flex items-start gap-2">
-                        <span className="font-bold text-primary">+</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
+          <div className="mx-auto w-full max-w-[920px] space-y-5">
+            <div className="overflow-hidden rounded-[8px] bg-secondary shadow-[0_20px_50px_rgba(34,30,30,0.12)]">
+              <div className="relative aspect-video w-full bg-secondary">
+                <video
+                  src="/videos/utfc-creed.mp4"
+                  poster="/images/motto-poster.jpg"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="h-full w-full object-cover"
+                  aria-label="United Thamizhagam FC club story video ending with crest and Believe Belong Conquer motto"
+                />
+              </div>
             </div>
-          )}
 
-          {charterTab === "standards" && (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              {principles.items.map((item) => (
-                <article
-                  key={item.code}
-                  className="flex flex-col justify-between gap-3 rounded-[6px] bg-section p-5 sm:p-6"
-                >
-                  <div className="space-y-2">
-                    <span className="inline-block rounded-[4px] bg-background px-2.5 py-1 text-[11px] font-bold tracking-[0.12em] text-primary">
-                      {item.code}
-                    </span>
-                    <h3 className="font-heading text-lg font-bold text-heading sm:text-xl">
-                      {item.title}
-                    </h3>
-                    <p className="text-xs leading-relaxed text-heading/80 sm:text-sm">
-                      {item.detail}
-                    </p>
-                  </div>
-                  <span className="w-fit rounded-[4px] bg-surface px-3 py-1.5 text-[11px] font-bold text-primary">
-                    {item.enforcement}
-                  </span>
-                </article>
-              ))}
+            <div className="flex flex-col items-center gap-2 text-center">
+              <Image
+                src="/images/united-crest.png"
+                alt="United Thamizhagam FC Emblem"
+                width={56}
+                height={68}
+                className="h-14 w-auto object-contain"
+              />
+              <p className="font-sports text-3xl tracking-wider text-heading sm:text-4xl">
+                BELIEVE. BELONG. CONQUER.
+              </p>
             </div>
-          )}
-
-          {charterTab === "phases" && (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              {milestones.items.map((phase) => (
-                <article
-                  key={phase.code}
-                  className={cn(
-                    "flex flex-col justify-between gap-3 rounded-[6px] p-5 sm:p-6",
-                    phase.isActive
-                      ? "bg-primary text-on-primary"
-                      : "bg-section text-heading",
-                  )}
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <span
-                        className={cn(
-                          "font-sports text-2xl leading-none",
-                          phase.isActive ? "text-accent" : "text-primary",
-                        )}
-                      >
-                        {phase.code}
-                      </span>
-                      <span
-                        className={cn(
-                          "rounded-[4px] px-2 py-0.5 text-[10px] font-bold",
-                          phase.isActive
-                            ? "bg-background/15 text-on-primary"
-                            : "bg-background text-primary",
-                        )}
-                      >
-                        {phase.tamilTag}
-                      </span>
-                    </div>
-                    <span
-                      className={cn(
-                        "rounded-[4px] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.12em]",
-                        phase.isActive
-                          ? "bg-background/15 text-on-primary"
-                          : "bg-background text-heading/75",
-                      )}
-                    >
-                      {phase.status}
-                    </span>
-                  </div>
-                  <h3
-                    className={cn(
-                      "font-heading text-lg font-bold",
-                      phase.isActive ? "text-on-primary" : "text-heading",
-                    )}
-                  >
-                    {phase.title}
-                  </h3>
-                  <p
-                    className={cn(
-                      "text-xs leading-relaxed sm:text-sm",
-                      phase.isActive ? "text-on-primary/85" : "text-heading/75",
-                    )}
-                  >
-                    <EnomotiaText text={phase.summary} inverted={phase.isActive} />
-                  </p>
-                </article>
-              ))}
-            </div>
-          )}
+          </div>
         </div>
       </section>
 

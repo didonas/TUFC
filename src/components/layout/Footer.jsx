@@ -75,11 +75,7 @@ const SOCIAL_LINKS = [
   { label: "YouTube", href: "https://youtube.com" },
 ];
 
-const LEGAL_LINKS = [
-  { label: "Privacy Policy", href: ROUTES.PRIVACY },
-  { label: "Terms & Conditions", href: ROUTES.TERMS },
-  { label: "Cookies Policy", href: ROUTES.COOKIES },
-];
+const LEGAL_LABELS = ["Privacy Policy", "Terms & Conditions", "Cookies Policy"];
 
 const CHENNAI_TIME_FORMATTER = new Intl.DateTimeFormat("en-GB", {
   timeZone: "Asia/Kolkata",
@@ -132,11 +128,7 @@ export function Footer() {
     };
   }, []);
 
-  const showRecruitmentBanner =
-    pathname !== ROUTES.PRIVACY &&
-    pathname !== ROUTES.TERMS &&
-    pathname !== ROUTES.COOKIES &&
-    pathname !== ROUTES.OFFLINE;
+  const showRecruitmentBanner = pathname !== "/offline";
 
   const handleCopy = async (id, value) => {
     try {
@@ -238,7 +230,7 @@ export function Footer() {
           {/* Site Navigations Row Aligned on Same 4-Column Axis */}
           <nav
             aria-label="Footer site navigation"
-            className="grid grid-cols-2 gap-x-6 gap-y-6 lg:grid-cols-[1.3fr_1.2fr_1.05fr_0.7fr] lg:gap-6"
+            className="grid grid-cols-1 gap-x-6 gap-y-6 min-[480px]:grid-cols-2 lg:grid-cols-[1.3fr_1.2fr_1.05fr_0.7fr] lg:gap-6"
           >
             {FOOTER_NAV_COLUMNS.map((column) => (
               <div
@@ -347,17 +339,14 @@ export function Footer() {
               </Link>{" "}
               &mdash; All rights reserved.
             </p>
-            {LEGAL_LINKS.map((item, index) => (
+            {LEGAL_LABELS.map((label, index) => (
               <div
-                key={item.href}
-                className={index === LEGAL_LINKS.length - 1 ? "lg:text-right" : undefined}
+                key={label}
+                className={index === LEGAL_LABELS.length - 1 ? "lg:text-right" : undefined}
               >
-                <Link
-                  href={item.href}
-                  className={`group inline-flex rounded-sm font-body text-xs font-medium text-heading focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.footerLinkUnderline}`}
-                >
-                  <FlipText text={item.label} />
-                </Link>
+                <span className="inline-block select-none font-body text-xs font-medium text-heading">
+                  {label}
+                </span>
               </div>
             ))}
           </div>

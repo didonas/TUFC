@@ -139,11 +139,18 @@ export function EditorialPageHero({
   bottomCenterSlot = null,
 }) {
   const [hoveredTeam, setHoveredTeam] = useState(null);
-  const factor = word.length <= 5 ? word.length * 0.62 : word.length * 0.54;
+  // Weight characters by approximate glyph width so wide words (e.g. "community")
+  // scale cleanly within any container or laptop viewport without horizontal/descender clipping.
+  const weightedLength = Array.from(word).reduce(
+    (sum, char) =>
+      sum + ("mwMW".includes(char) ? 0.94 : "iltfjI1- ".includes(char) ? 0.42 : 0.64),
+    0,
+  );
+  const factor = Math.max(weightedLength, 3.5);
   const displayWidthStyle = {
     fontSize: compact
-      ? `clamp(2.75rem, calc(74vw / ${factor.toFixed(2)}), 11.5rem)`
-      : `clamp(3.75rem, calc(94vw / ${factor.toFixed(2)}), 22rem)`,
+      ? `clamp(2.25rem, calc(74cqw / ${factor.toFixed(2)}), 10rem)`
+      : `clamp(2.75rem, calc(86cqw / ${factor.toFixed(2)}), 16rem)`,
   };
   const [leftTeamLine1, leftTeamLine2] = splitTeamNameTwoLines(splitScore?.leftLabel);
   const [rightTeamLine1, rightTeamLine2] = splitTeamNameTwoLines(splitScore?.rightLabel);
@@ -153,8 +160,8 @@ export function EditorialPageHero({
 
   return (
     <section
-      className={`hero-original-typography relative flex w-full flex-col overflow-hidden bg-background ${
-        compact ? "min-h-[38svh] justify-between" : "min-h-[calc(100svh-var(--navbar-height))]"
+      className={`hero-original-typography relative flex w-full flex-col overflow-x-clip bg-background ${
+        compact ? "min-h-[40svh] justify-between" : "min-h-[100svh]"
       }`}
     >
       {hasMatchLogoBackdrop ? (
@@ -220,7 +227,7 @@ export function EditorialPageHero({
         </>
       ) : null}
 
-      <div className="relative z-20 mx-auto flex w-full max-w-[var(--container-max)] flex-1 flex-col justify-between px-[var(--section-padding-x)] pb-8 pt-6 sm:pb-10">
+      <div className="relative z-20 mx-auto flex w-full max-w-[var(--container-max)] flex-1 flex-col justify-between px-[var(--section-padding-x)] pt-[calc(var(--navbar-height)+1.5rem)] pb-8 sm:pb-10">
         {splitScore && scorePlacement === "below" ? (
           hideWord ? (
             <div className="relative flex flex-1 items-center justify-center overflow-hidden">
@@ -363,7 +370,7 @@ export function EditorialPageHero({
             </div>
           )
         ) : (
-          <div className="relative flex flex-1 items-center justify-center overflow-hidden">
+          <div className="@container relative flex flex-1 items-center justify-center overflow-visible">
             {splitScore ? (
               <div
                 aria-hidden="true"
@@ -404,7 +411,7 @@ export function EditorialPageHero({
             ) : null}
 
             <h1
-              className={`relative z-10 w-full select-none whitespace-nowrap text-center font-heading font-semibold lowercase leading-[0.88] tracking-[-0.02em] ${wordClassName}`}
+              className={`relative z-10 w-full select-none whitespace-nowrap py-[0.08em] text-center font-heading font-semibold lowercase leading-[1.06] tracking-[-0.02em] ${wordClassName}`}
               style={displayWidthStyle}
             >
               {word}

@@ -156,7 +156,7 @@ export function SquadDirectory() {
                 <Link
                   key={`${activeTier}-${playerSlug}-${index}`}
                   href={`/squad/${playerSlug}`}
-                  className="group block w-[calc((100%-2rem-1px)/3)] shrink-0 grow-0 min-w-0 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-[calc((100%-3rem-1px)/4)] md:w-[calc((100%-5rem-1px)/6)]"
+                  className="group block w-[calc((100%-1rem-2px)/2)] shrink-0 grow-0 min-w-0 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-[calc((100%-3rem-2px)/4)] md:w-[calc((100%-5rem-4px)/6)]"
                 >
                   <div className="relative aspect-[4/5] w-full pt-3">
                     <div
